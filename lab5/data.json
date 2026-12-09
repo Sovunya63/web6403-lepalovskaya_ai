@@ -1,0 +1,23 @@
+{
+  "/memes": {
+    "get": [
+      {
+        "image": "images/img1.jpg",
+        "text": "ну так сказать жиза да"
+      },
+      {
+        "image": "images/img3.jpg",
+        "text": "мой научник спросил: магистратура это рай?"
+      },
+      {
+        "image": "images/img5.jpg",
+        "text": "эм эт че"
+      }
+    ]
+  },
+  "/suggestions": {
+    "post": {
+      "message": "Мем успешно отправлен!"
+    }
+  }
+}
